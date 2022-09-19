@@ -30,7 +30,8 @@ London Borough 자료와 fly tipping 자료를 결합하여 geopackage에 담기
 ![스크린샷(25)](https://user-images.githubusercontent.com/112863446/191000441-aaeb5919-6cf3-460d-88b5-2e40b19bbe2d.png)  
 
 * 저장결과  
-![image](https://user-images.githubusercontent.com/112863446/191000746-f24591c1-8778-4e7b-8d90-e74dde56bce1.png)
+![스크린샷(26)](https://user-images.githubusercontent.com/112863446/191000830-1f804584-2575-4180-ab62-f21aa9e3c73d.png)
+
 
 
 
